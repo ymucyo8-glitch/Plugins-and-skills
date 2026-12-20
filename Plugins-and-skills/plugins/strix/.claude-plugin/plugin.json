@@ -1,0 +1,7 @@
+{
+  "name": "strix",
+  "description": "Skills for Strix autonomous AI penetration testing: pentesting, vulnerability finding and fixing, CI scanning",
+  "author": { "name": "usestrix" },
+  "license": "Apache-2.0",
+  "homepage": "https://docs.strix.ai"
+}

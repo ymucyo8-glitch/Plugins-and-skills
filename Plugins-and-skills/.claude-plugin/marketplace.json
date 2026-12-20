@@ -1,0 +1,13 @@
+{
+  "name": "plugins-and-skills",
+  "owner": { "name": "ymucyo8-glitch" },
+  "plugins": [
+    { "name": "agent-browser", "source": "./plugins/agent-browser", "description": "Browser automation for AI agents", "category": "development" },
+    { "name": "claude-mem", "source": "./plugins/claude-mem", "description": "Persistent memory for Claude Code across sessions" },
+    { "name": "find-skills", "source": "./plugins/find-skills", "description": "Discover and install agent skills" },
+    { "name": "21st", "source": "./plugins/21st", "description": "21st.dev MCP (UI component search and generation) plus nine UI skills", "category": "design" },
+    { "name": "taste-skill", "source": "./plugins/taste-skill", "description": "Design and review original websites, landing pages and dashboards", "category": "design" },
+    { "name": "strix", "source": "./plugins/strix", "description": "Skills for Strix autonomous AI penetration testing", "category": "security" },
+    { "name": "gstack", "source": "./plugins/gstack", "description": "Installer plugin for gstack engineering workflow skills", "category": "development" }
+  ]
+}

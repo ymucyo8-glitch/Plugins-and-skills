@@ -1,0 +1,6 @@
+{
+  "name": "agent-browser",
+  "description": "Browser automation for AI agents: web testing, form filling, screenshots, data extraction",
+  "author": { "name": "Vercel" },
+  "license": "Apache-2.0"
+}
